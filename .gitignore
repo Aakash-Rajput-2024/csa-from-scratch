@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+profiles/*.nsys-rep
+profiles/*.ncu-rep
+profiles/*.sqlite
